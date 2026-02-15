@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Avijeet | Personal Website</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-gray-100 text-gray-800">
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white">
+      <div class="max-w-6xl mx-auto px-6 py-8 text-center">
+        <h1 class="text-3xl md:text-4xl font-bold tracking-wide">
+          AVIJEEET KUMAR DAS
+        </h1>
+        <p class="mt-2 text-lg opacity-90">Junior MERN Stack Developer</p>
+
+        <!-- Navigation -->
+        <nav class="mt-8">
+          <ul
+            class="flex flex-wrap justify-center gap-10 md:gap-14 text-sm md:text-base font-semibold"
+          >
+            <li>
+              <a
+                href="#home"
+                class="px-4 py-2 rounded-lg transition-all duration-300 hover:bg-white hover:text-indigo-600 hover:shadow-lg"
+              >
+                HOME
+              </a>
+            </li>
+            <li>
+              <a
+                href="#about"
+                class="px-4 py-2 rounded-lg transition-all duration-300 hover:bg-white hover:text-indigo-600 hover:shadow-lg"
+              >
+                ABOUT
+              </a>
+            </li>
+            <li>
+              <a
+                href="#skills"
+                class="px-4 py-2 rounded-lg transition-all duration-300 hover:bg-white hover:text-indigo-600 hover:shadow-lg"
+              >
+                SKILLS
+              </a>
+            </li>
+            <li>
+              <a
+                href="#highlights"
+                class="px-4 py-2 rounded-lg transition-all duration-300 hover:bg-white hover:text-indigo-600 hover:shadow-lg"
+              >
+                HIGHLIGHTS
+              </a>
+            </li>
+            <li>
+              <a
+                href="#contact"
+                class="px-4 py-2 rounded-lg transition-all duration-300 hover:bg-white hover:text-indigo-600 hover:shadow-lg"
+              >
+                CONTACT
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main -->
+    <main class="max-w-6xl mx-auto px-6 py-10 space-y-12">
+      <!-- About Section -->
+      <section id="about" class="bg-white rounded-xl shadow-md p-6 md:p-10">
+        <h2 class="text-2xl font-bold mb-6 text-indigo-600">About Me</h2>
+
+        <div class="flex flex-col md:flex-row gap-8 items-center">
+          <img
+            src="image/ME.jpg"
+            alt="Avijeet Kumar Das"
+            class="w-40 h-48 object-cover rounded-lg border-4 border-indigo-500"
+          />
+
+          <div>
+            <h3 class="text-xl font-semibold mb-2">Avijeet Kumar Das</h3>
+            <p class="leading-relaxed text-gray-700">
+              My name is <strong>Avijeet Kumar Das</strong>. I am a Physics
+              graduate with a strong passion for learning and innovation.
+              <br /><br />
+              I completed my <strong>graduation degree in Physics</strong>,
+              where I developed strong analytical thinking. Later, I decided to
+              <strong>shift my field</strong> to explore technology-driven
+              opportunities. <br /><br />
+              I aim to apply
+              <strong>scientific thinking, technology, and leadership</strong>
+              to real-world challenges. I have strong professional communication
+              skills with excellent <strong>English proficiency</strong> and a
+              growing interest in <strong>Machine Learning</strong>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="bg-white rounded-xl shadow-md p-6 md:p-10">
+        <h2 class="text-2xl font-bold mb-6 text-indigo-600">My Skills</h2>
+
+        <div class="grid md:grid-cols-2 gap-8">
+          <!-- Professional Skills -->
+          <article>
+            <h3 class="text-xl font-semibold mb-4">Professional Skills</h3>
+            <ul class="space-y-3 list-disc list-inside text-gray-700">
+              <li>
+                <strong>Scientific & Analytical Thinking</strong> – Problem
+                solving
+              </li>
+              <li>
+                <strong>Communication Skills</strong> – Professional English
+              </li>
+              <li>
+                <strong>Physics Background</strong> – Core scientific foundation
+              </li>
+              <li>
+                <strong>Leadership & Teamwork</strong> – Collaborative mindset
+              </li>
+            </ul>
+          </article>
+
+          <!-- Language Skills -->
+          <article>
+            <h3 class="text-xl font-semibold mb-4">Language Skills</h3>
+            <ul class="space-y-2">
+              <li class="bg-indigo-100 inline-block px-4 py-1 rounded-full">
+                English
+              </li>
+              <li class="bg-indigo-100 inline-block px-4 py-1 rounded-full">
+                Bangla
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Development Plan -->
+        <article id="highlights" class="mt-8">
+          <h3 class="text-xl font-semibold mb-4">Skill Development Plan</h3>
+          <ol class="list-decimal list-inside space-y-2 text-gray-700">
+            <li>Machine Learning</li>
+            <li>Python Programming</li>
+            <li>Data Analysis</li>
+            <li>Artificial Intelligence</li>
+            <li>Sustainability & Technology</li>
+          </ol>
+        </article>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="bg-white rounded-xl shadow-md p-6 md:p-10">
+        <h2 class="text-2xl font-bold mb-6 text-indigo-600">Contact Me</h2>
+
+        <form class="space-y-5 max-w-md">
+          <div>
+            <label class="block font-semibold mb-1">Name</label>
+            <input
+              type="text"
+              class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+
+          <div>
+            <label class="block font-semibold mb-1">Email</label>
+            <input
+              type="email"
+              class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+
+          <div>
+            <label class="block font-semibold mb-1">Message</label>
+            <textarea
+              rows="5"
+              class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+              placeholder="Write your message..."
+              required
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="bg-indigo-600 text-white px-6 py-2 rounded-lg hover:bg-indigo-700 transition"
+          >
+            Send Message
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 text-center py-8">
+      <h3 class="font-semibold mb-3">Built as part of my learning journey</h3>
+
+      <p class="mb-4">
+        Email:
+        <a
+          href="mailto:avijeetkumar440@gmail.com"
+          class="text-indigo-400 hover:underline"
+        >
+          avijeetkumar440@gmail.com
+        </a>
+        | Mobile:
+        <a href="tel:+8801795718556" class="text-indigo-400 hover:underline">
+          +880 1795 718 556
+        </a>
+      </p>
+
+      <!-- Social Icons -->
+      <div class="flex justify-center gap-8 mt-4">
+        <a
+          href="https://facebook.com/your-profile"
+          target="_blank"
+          class="text-gray-400 text-2xl transition-all duration-300 hover:text-blue-500 hover:shadow-lg"
+          aria-label="Facebook"
+        >
+          <i class="fa fa-facebook-f"></i>
+        </a>
+
+        <a
+          href="https://linkedin.com/in/your-profile"
+          target="_blank"
+          class="text-gray-400 text-2xl transition-all duration-300 hover:text-blue-400 hover:shadow-lg"
+          aria-label="LinkedIn"
+        >
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>
